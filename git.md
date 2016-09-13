@@ -17,6 +17,33 @@
 ![division VCS](https://git-scm.com/book/en/v2/book/01-introduction/images/distributed.png)
 
 
+#### git 상태
+
+* Committed 
+데이터가 로컬 디비에 안전하게 저장됨
+* Modified 
+수정한 파일이 로컬 디비에 커밋하지 않음
+* Staged
+현재 수정한 파일을 곧 커밋할 것이라고 표시한 상태
+
+##### 디렉토리
+
+* Git directory
+git이 프로젝트의 메타데이터와 객체 데이터베이스를 저장하는 곳. 다른 컴퓨터에 있는 저장소를 Clone할때 git 디렉토리가 생성된다.
+
+* Working directory 
+프로젝트의 특정 버전을 Checkout한 것이다. Git 디렉토리는 지금 작업하는 디스크에 있고 그 디렉토리 안에 압축된 데이터베이스에서 파일을 가져와서 워킹 디렉토리르 만든다.
+
+* Staging Area 
+Git directory 에 있다. 단순한 파일이고 곧 커밋할 파일에 대한 정보를 저장한다. 
+
+1. 워킹 디렉토리에서 파일을 수정한다.
+2. Staging Area에 파일을 Stage 해서 커밋할 스냅샷을 만든다.
+3. Staging Area에 있는 파일을 커밋해서 Git 디렉토리에 영구적인 스냅샷으로 저장한다. 
+
+![워킹디렉토리, staging area, .git directory](https://git-scm.com/book/en/v2/book/01-introduction/images/areas.png)
+
+
 
 
 #### git install 
