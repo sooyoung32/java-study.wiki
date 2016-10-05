@@ -1,5 +1,12 @@
 ## Git 
 
+#### 스냅샷
+Subversion과 Subversion 비슷한 놈들과 Git의 가장 큰 차이점은 데이터를 다루는 방법에 있다. 큰 틀에서 봤을 때 VCS 시스템 대부분은 관리하는 정보가 파일들의 목록이다. CVS, Subversion, Perforce, Bazaar 등의 시스템은 각 파일의 변화를 시간순으로 관리하면서 파일들의 집합을 관리한다.
+
+Git은 이런 식으로 데이터를 저장하지도 취급하지도 않는다. 대신 Git은 데이터를 파일 시스템 스냅샷으로 취급하고 크기가 아주 작다. Git은 커밋하거나 프로젝트의 상태를 저장할 때마다 파일이 존재하는 그 순간을 중요하게 여긴다. 파일이 달라지지 않았으면 Git은 성능을 위해서 파일을 새로 저장하지 않는다. 단지 이전 상태의 파일에 대한 링크만 저장한다. Git은 데이터를 스냅샷의 스트림처럼 취급한다.
+
+![여기를 읽어보세용](https://git-scm.com/book/ko/v2/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Git-%EA%B8%B0%EC%B4%88)
+
 #### VCS (Version Control System)
 버전 관리 시스템은 파일 변화를 시간에 따라 기록했다가 나중에 특정 시점의 버전을 다시 꺼내올 수 있는 시스템이다.
 
@@ -69,8 +76,52 @@ $ sudo port install git-core +svn +doc +bash_completion +gitweb
 
 
 #### git 기본 명령어
+* config 
+> $ git config --global user.name "John Doe"
+> $ git config --global user.email johndoe@example.com
+> $ git config --list
 
+* git init 
+> $ git init
+.git 레파지토리 생성
 
+* clone 
+> $ git clone 'url'
+레파지토리를 복제한다. .git 레파지토리가 생성된다.
+
+* status
+> $ git status (-s) 
+파일 상태를 보여준다. 
+
+* add
+> $ git add 'filename' or . (모든파일)
+untrack 파일을 staging 영역에 올리거나, track 파일이자 modified 된 파일을 staging 영역에 올려 commit 이 가능한 상태로 변경한다.
+
+* .gitignore 파일
+.gitignore는 git 이 관리 하지 않아도되는 파일들을 적어둔다. 보통 로그 파일이나, 빌드툴이 자동으로 생성하는 파일들 ex) classes 디렉토리.. 
+![gitignore 파일 만들기](https://www.gitignore.io/)
+
+* diff
+> $ git diff 
+변경한것 차이점 보기 
+
+* commit
+> $ git commit -m "comment"
+나의 로컬 레파지토리에 저장한다.
+> $git commit -a -m 'added new benchmarks'
+git add 하지 않고 바로 commit. tracked 한 파일을 모두 staging 영역에 넣고 커밋한다. 
+
+* push
+> $ git push [저장소이름] [브랜치이름]
+> $ git push origin master 
+
+* fetch
+> $ git fetch [remote-name]
+로컬에 없고 원격에 있는 내용을 로컬로 가져온다. 자동 merge는 안된다. 
+
+* pull
+> $ git pull 
+로컬에 없고 원격에 있는 내용을 로컬로 가져온다. 자동으로 merge도 된다. 
 
 
 #### git client
