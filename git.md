@@ -80,52 +80,43 @@ $ sudo port install git-core +svn +doc +bash_completion +gitweb
 > $ git config --global user.email johndoe@example.com
 > $ git config --list
 
-* git init 
+* git init : .git 레파지토리 생성
 > $ git init
 
-.git 레파지토리 생성
-
-* clone 
+* clone : 레파지토리를 복제한다. .git 레파지토리가 생성된다.
 > $ git clone 'url'
 
-레파지토리를 복제한다. .git 레파지토리가 생성된다.
-
-* status
+* status : 파일 상태를 보여준다. 
 > $ git status (-s) 
 
-파일 상태를 보여준다. 
-
-* add
+* add : untrack 파일을 staging 영역에 올리거나, track 파일이자 modified 된 파일을 staging 영역에 올려 commit 이 가능한 상태로 변경한다.
 > $ git add 'filename' or . (모든파일)
 
-untrack 파일을 staging 영역에 올리거나, track 파일이자 modified 된 파일을 staging 영역에 올려 commit 이 가능한 상태로 변경한다.
+
 
 * .gitignore 파일
 .gitignore는 git 이 관리 하지 않아도되는 파일들을 적어둔다. 보통 로그 파일이나, 빌드툴이 자동으로 생성하는 파일들 ex) classes 디렉토리.. 
 ![gitignore 파일 만들기](https://www.gitignore.io/)
 
-* diff
+* diff : 변경한것 차이점 보기 
 > $ git diff 
-변경한것 차이점 보기 
 
-* commit
+* commit :나의 로컬 레파지토리에 저장한다.
 > $ git commit -m "comment"
-나의 로컬 레파지토리에 저장한다.
+
 > $git commit -a -m 'added new benchmarks'
-git add 하지 않고 바로 commit. tracked 한 파일을 모두 staging 영역에 넣고 커밋한다. 
+> git add 하지 않고 바로 commit. tracked 한 파일을 모두 staging 영역에 넣고 커밋한다. 
 
 * push
 > $ git push [저장소이름] [브랜치이름]
 > $ git push origin master 
 
-* fetch
+* fetch :로컬에 없고 원격에 있는 내용을 로컬로 가져온다. 자동 merge는 안된다. 
 > $ git fetch [remote-name]
-로컬에 없고 원격에 있는 내용을 로컬로 가져온다. 자동 merge는 안된다. 
 
-* pull
+
+* pull:로컬에 없고 원격에 있는 내용을 로컬로 가져온다. 자동으로 merge도 된다. 
 > $ git pull 
-로컬에 없고 원격에 있는 내용을 로컬로 가져온다. 자동으로 merge도 된다. 
-
 
 #### git client
 * https://www.sourcetreeapp.com/download/
