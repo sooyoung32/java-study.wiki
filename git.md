@@ -104,8 +104,9 @@ $ sudo port install git-core +svn +doc +bash_completion +gitweb
 * commit :나의 로컬 레파지토리에 저장한다.
 > $ git commit -m "comment"
 
+* git add 하지 않고 바로 commit. tracked 한 파일을 모두 staging 영역에 넣고 커밋한다. 
 > $git commit -a -m 'added new benchmarks'
-> git add 하지 않고 바로 commit. tracked 한 파일을 모두 staging 영역에 넣고 커밋한다. 
+
 
 * push
 > $ git push [저장소이름] [브랜치이름]
