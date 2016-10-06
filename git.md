@@ -82,18 +82,22 @@ $ sudo port install git-core +svn +doc +bash_completion +gitweb
 
 * git init 
 > $ git init
+
 .git 레파지토리 생성
 
 * clone 
 > $ git clone 'url'
+
 레파지토리를 복제한다. .git 레파지토리가 생성된다.
 
 * status
 > $ git status (-s) 
+
 파일 상태를 보여준다. 
 
 * add
 > $ git add 'filename' or . (모든파일)
+
 untrack 파일을 staging 영역에 올리거나, track 파일이자 modified 된 파일을 staging 영역에 올려 commit 이 가능한 상태로 변경한다.
 
 * .gitignore 파일
