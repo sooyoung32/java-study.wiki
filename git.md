@@ -23,16 +23,6 @@ Git은 이런 식으로 데이터를 저장하지도 취급하지도 않는다. 
 
 [여기](https://git-scm.com/book/ko/v2/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Git-%EA%B8%B0%EC%B4%88)
 
-#### git 상태
-
-* untracked
-* tracked
-  * Committed 
-  데이터가 로컬 디비에 안전하게 저장됨
-  * Modified 
-  수정한 파일이 로컬 디비에 커밋하지 않음
-  * Staged
-  현재 수정한 파일을 곧 커밋할 것이라고 표시한 상태
 
 ##### 디렉토리
 
@@ -51,8 +41,16 @@ Git directory 에 있다. 단순한 파일이고 곧 커밋할 파일에 대한 
 
 ![워킹디렉토리, staging area, .git directory](https://git-scm.com/book/en/v2/book/01-introduction/images/areas.png)
 
+#### git 상태
 
-
+* untracked
+* tracked
+  * Committed 
+  데이터가 로컬 디비에 안전하게 저장됨
+  * Modified 
+  수정한 파일이 로컬 디비에 커밋하지 않음
+  * Staged
+  현재 수정한 파일을 곧 커밋할 것이라고 표시한 상태
 
 #### git install 
 * linux
