@@ -1,5 +1,5 @@
 Welcome to the java-study wiki!
-
+* [스터디 공지](스터디 공지)
 * [아주 간단한 git](git)
 * [마크다운](마크다운 문법)
 * 제 1장 
