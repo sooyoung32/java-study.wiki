@@ -3,7 +3,8 @@
 ▶ 입출력(I/O)이란?
  - 입력(Iuput)과 출력(Output)을 줄여 부르는 말
  - 두 대상 간의 데이터를 주고 받는 것
- - 흐름의 방향( 입력 스트림(InputStream), 출력 스트림(OutputStream) )과 데이터의 형태(문자 스트림, 바이트 스트림)에 따라 나뉜다.
+ - 흐름의 방향(입력 스트림(InputStream), 출력 스트림(OutputStream))과 
+   데이터의 형태(문자 스트림, 바이트 스트림)에 따라 나뉜다.
 
 ▶ 스트림(Stream)이란?
  - 데이터를 운반(입출력)하는데 사용되는 연결통로
@@ -25,12 +26,16 @@
     응용(목적, 필터)
     : 목적
 
-    InputStream is = System.in; // is : 노드, 근본
-    Reader ir = new InputStreamReader(is); // ir : 브릿지
-    BufferedReader br = new BufferedReader(ir); // 응용, 목적, 필터
+    InputStream is = System.in; 
+    // is : 노드, 근본
+    Reader ir = new InputStreamReader(is); 
+    // ir : 브릿지
+    BufferedReader br = new BufferedReader(ir); 
+    // 응용, 목적, 필터
     String line = br.readLine(); 
    
-    PrintStream ps = System.out; // ps : 근본, 노드
+    PrintStream ps = System.out; 
+    // ps : 근본, 노드
     ps.println(line);
    
 1.2 바이트 스트림(Byte Stream)과 문자 스트림(Character Stream)
