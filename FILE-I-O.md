@@ -12,29 +12,27 @@
  - 입출력을 동시에 하려면 2개의 스트림이 필요하다.
    
    (1) 특징 
-    1) FIFO (First in First out)
-    2) 지연성
-    3) 유연성
-    4) 단방향성 (스트림 2개 필요)
+      1. FIFO (First in First out)
+      2. 지연성
+      3. 유연성
+      4. 단방향성 (스트림 2개 필요)
  
    (2) 역할
-    근본
-    : 근원지, 목적지와 직접 연결된 스트림
-    브릿지 (byte형 문자가 깨질수도 있기 때문에)
-    : byte Stream -> char Stream
+      1. 근본 : 근원지, 목적지와 직접 연결된 스트림
+      2. 브릿지 (byte형 문자가 깨질수도 있기 때문에): byte Stream -> char Stream
       ( InputStreamReader, OutputStreamWriter )
-    응용(목적, 필터)
-    : 목적
-
-    InputStream is = System.in; 
+      3. 응용(목적, 필터) : 목적
+     
+    # 사용법
+    ## InputStream is = System.in; 
     // is : 노드, 근본
-    Reader ir = new InputStreamReader(is); 
+    ##Reader ir = new InputStreamReader(is); 
     // ir : 브릿지
-    BufferedReader br = new BufferedReader(ir); 
+    ## BufferedReader br = new BufferedReader(ir); 
     // 응용, 목적, 필터
-    String line = br.readLine(); 
-   
-    PrintStream ps = System.out; 
+    ##String line = br.readLine();
+    // 한 줄을 다 읽음
+    ##PrintStream ps = System.out; 
     // ps : 근본, 노드
     ps.println(line);
    
