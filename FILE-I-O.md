@@ -47,4 +47,10 @@
  - 2바이트 스트림이다.
  ex) XXXReader, XXXWriter 
  
+| 생성자                            | 설명                                                                                                     |
+|-----------------------------------|----------------------------------------------------------------------------------------------------------|
+| File(File parent, String child)   | 이미 생성되어 있는 File 객체(parent)와 그 디렉터리의 하위 디렉터리 이름으로 새로운 File 객체를 생성한다. |
+| File(String pathname)             | 지정한 디렉터리 이름으로 File 객체를 생성한다.                                                           |
+| File(String parent, String child) | 상위 디렉터리(parent)와 하위 디렉터리(child)로 File 객체를 생성한다.                                     |
+| File(URI uri)                     | URI에 따른 File 객체를 생성한다.                                                                         |
 
